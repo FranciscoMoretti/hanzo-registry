@@ -1,0 +1,14 @@
+{
+  "name": "hanzo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "chat-js registry check && bun test tests",
+    "dev": "chat-js registry dev",
+    "build": "chat-js registry build"
+  },
+  "devDependencies": {
+    "chat-js": "1.0.0-beta.15",
+    "@chat-js/registry": "0.2.0-beta.23"
+  }
+}
